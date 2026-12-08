@@ -11,7 +11,7 @@ A personal knowledge base documenting my learning journey in cybersecurity throu
 
 ## Resources
 
-- [Cybersecurity Glossary](./resources/glossary.md)
+- [Cybersecurity Acronyms](./resources/acronyms.md)
 
 ## Purpose
 

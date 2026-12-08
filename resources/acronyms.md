@@ -1,6 +1,6 @@
-# Cybersecurity Glossary
+# Cybersecurity Acronyms
 
-This glossary contains cybersecurity terms and acronyms encountered throughout my studies.
+This document contains cybersecurity acronyms encountered throughout my studies.
 
 ---
 
