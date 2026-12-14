@@ -1,4 +1,3 @@
-
 # Cybersecurity Studies
 
 A personal knowledge base documenting my learning journey in cybersecurity through study notes, hands-on labs, and technical resources.
@@ -8,10 +7,11 @@ A personal knowledge base documenting my learning journey in cybersecurity throu
 | Course | Provider | Status |
 | --- | --- | --- |
 | [Google Cybersecurity Professional Certificate](./google-cybersecurity-certificate/) | Google | In progress |
+| [Networking Essentials](./cisco-networking-academy/) | Cisco | Completed |
 
 ## Resources
 
-- [Cybersecurity Acronyms](./resources/acronyms.md)
+- [Cybersecurity and Networking Acronyms](./resources/acronyms.md)
 
 ## Purpose
 
