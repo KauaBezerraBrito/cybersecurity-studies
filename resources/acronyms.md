@@ -198,6 +198,10 @@ Media Access Control.
 
 Metropolitan Area Network.
 
+### MDR
+
+Managed Detection and Response.
+
 ### MFA
 
 Multi-Factor Authentication.
@@ -305,6 +309,10 @@ Security Information and Event Management.
 ### SLAAC
 
 Stateless Address Autoconfiguration.
+
+### SOAR
+
+Security Orchestration, Automation, and Response.
 
 ### SOC
 
